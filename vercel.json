@@ -1,0 +1,4 @@
+{
+  "framework": "nextjs",
+  "functions": { "api/**": { "maxDuration": 10 } }
+}
